@@ -1,132 +1,731 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover Kenya with Khan Safaris — family-run safari experiences across the Maasai Mara, Amboseli and beyond since 1980.">
+  <meta name="description" content="Discover Kenya with Khan Safaris. Family-run safari experiences across Maasai Mara, Amboseli, Tsavo and beyond since 1980.">
+  <meta name="theme-color" content="#102c25">
+
   <title>Khan Safaris | Discover Kenya, Personally</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- International phone number selector -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.1/build/css/intlTelInput.css">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
 <header>
   <div class="container nav">
-    <a class="brand" href="#home">Khan Safaris<span>Kenya · Since 1980</span></a>
+    <a class="brand" href="#home">
+      Khan Safaris
+      <span>Kenya · Since 1980</span>
+    </a>
+
     <button class="menu-btn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
     <nav>
-      <a href="#about">About</a><a href="#safaris">Safaris</a><a href="#why">Why Us</a><a href="#enquire" class="nav-cta">Enquire Now</a>
+      <a href="#about">About</a>
+      <a href="#safaris">Safaris</a>
+      <a href="#vehicles">Our Vehicles</a>
+      <a href="#team">Our Team</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#faq">FAQs</a>
+      <a href="#enquire" class="nav-cta">Enquire Now</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <section class="hero" id="home">
-    <div class="container hero-content">
-      <div class="eyebrow">Kenya · Est. 1980 · Family-run</div>
-      <h1>Twenty years+ on Kenya's <em>oldest trails,</em> still leading the way.</h1>
-      <p>Khan Safaris has guided travellers across the Maasai Mara, Amboseli and beyond for over two decades. We're still on the road, still planning journeys, and still doing what we love.</p>
-      <div class="hero-actions"><a class="btn" href="#enquire">Plan Your Safari</a><a class="btn btn-outline" href="#safaris">Explore Safaris</a></div>
-      <div class="hero-meta">Local knowledge <span>✦</span> Personal service <span>✦</span> Real Kenya</div>
-    </div>
-  </section>
 
-  <section class="container intro" id="about">
-    <div class="intro-image">
-      <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1100&q=85" alt="African savannah landscape at sunset">
-      <div class="image-note"><strong>20+</strong> years creating journeys across Kenya</div>
-    </div>
-    <div class="intro-copy">
-      <div class="eyebrow">Our story</div>
-      <h2>Kenya is our home. Sharing it is our passion.</h2>
-      <p><strong>Khan Safaris started with one simple aim: to show travellers the Kenya we know — up close, unhurried and with care.</strong></p>
-      <p>More than twenty years later, that aim still guides everything we do. We are a family-run safari team, and every journey is handled personally by people who know these roads, parks and communities.</p>
-      <p>From your first enquiry to your final game drive, you deal directly with our team. We help you choose the right parks, travel dates, accommodation and pace, then coordinate the details so you can enjoy the experience.</p>
-      <p>Whether it is your first visit to Africa, a family holiday, a special celebration or a return to the wild, we want your time in Kenya to feel personal and memorable.</p>
-      <div class="stats"><div><strong>1980</strong><span>Our journey began</span></div><div><strong>2026</strong><span>Still exploring</span></div><div><strong>Kenya</strong><span>Our home ground</span></div></div>
-    </div>
-  </section>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-content">
+    <div class="eyebrow">Kenya · Est. 1980 · Family-run</div>
 
-  <section class="gallery section">
-    <div class="container">
-      <div class="section-head"><div class="eyebrow">A taste of the Mara</div><h2>Scenes from the road.</h2><p>Kenya is full of moments that stay with you. Here is a glimpse of the wildlife and landscapes that make every drive different.</p></div>
-      <div class="gallery-grid">
-        <div class="gallery-card"><img src="images/elephant-tusker.jpg" alt="Big tusker elephant on a Khan Safaris game drive" loading="lazy"><span>A big tusker, spotted on drive</span></div>
-        <div class="gallery-card"><img src="images/lion-cubs.jpg" alt="Lioness and cub on the trail in the Mara" loading="lazy"><span>Lioness &amp; cub, on the trail</span></div>
-        <div class="gallery-card"><img src="images/buffalo.jpg" alt="Cape buffalo in golden evening light" loading="lazy"><span>Buffalo at golden hour</span></div>
-        <div class="gallery-card"><img src="images/giraffe-oxpeckers.jpg" alt="Giraffe with oxpecker birds on its back" loading="lazy"><span>Giraffe &amp; oxpeckers</span></div>
-        <div class="gallery-card"><img src="images/impala-oxpecker.jpg" alt="Impala herd with an oxpecker bird" loading="lazy"><span>Impala herd, up close</span></div>
+    <h1>Discover Kenya's <em>wildest landscapes.</em></h1>
+
+    <p>
+      For over four decades, Khan Safaris has been sharing the beauty
+      of Kenya through personal safari experiences, local knowledge
+      and unforgettable journeys.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn" href="#enquire">Plan Your Safari</a>
+      <a class="btn btn-outline" href="#safaris">Explore Safaris</a>
+    </div>
+
+    <div class="hero-meta">
+      Local knowledge <span>✦</span>
+      Personal service <span>✦</span>
+      Real Kenya
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="container intro" id="about">
+  <div class="intro-image">
+    <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1100&q=85" alt="African savannah landscape">
+
+    <div class="image-note">
+      <strong>1980</strong>
+      Our journey began
+    </div>
+  </div>
+
+  <div class="intro-copy">
+    <div class="eyebrow">Our story</div>
+
+    <h2>Kenya is our home. Sharing it is our passion.</h2>
+
+    <p><strong>Khan Safaris started with one simple aim: to show travellers the Kenya we know — up close, unhurried and with care.</strong></p>
+
+    <p>
+      More than four decades later, that aim continues to guide
+      everything we do. We are a family-run safari team with a
+      passion for Kenya's wildlife, landscapes and communities.
+    </p>
+
+    <p>
+      From your first enquiry to your final game drive, you deal
+      directly with our team. We help you select destinations,
+      accommodation and travel arrangements to suit your journey.
+    </p>
+
+    <p>
+      Whether it is your first visit to Africa, a family holiday,
+      a special celebration or a return to the wild, we want
+      your time in Kenya to be personal and memorable.
+    </p>
+
+    <div class="stats">
+      <div><strong>1980</strong><span>Established</span></div>
+      <div><strong>40+</strong><span>Years of experience</span></div>
+      <div><strong>Kenya</strong><span>Our home ground</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery section">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">A taste of Kenya</div>
+      <h2>Scenes from the road.</h2>
+      <p>Discover the wildlife and landscapes that make every safari different.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-card">
+        <img src="images/elephant-tusker.jpg" alt="Elephant on safari" loading="lazy">
+        <span>A big tusker, spotted on drive</span>
+      </div>
+
+      <div class="gallery-card">
+        <img src="images/lion-cubs.jpg" alt="Lioness and cub" loading="lazy">
+        <span>Lioness and cub on the trail</span>
+      </div>
+
+      <div class="gallery-card">
+        <img src="images/buffalo.jpg" alt="Cape buffalo" loading="lazy">
+        <span>Buffalo at golden hour</span>
+      </div>
+
+      <div class="gallery-card">
+        <img src="images/giraffe-oxpeckers.jpg" alt="Giraffe and oxpeckers" loading="lazy">
+        <span>Giraffe and oxpeckers</span>
+      </div>
+
+      <div class="gallery-card">
+        <img src="images/impala-oxpecker.jpg" alt="Impala herd" loading="lazy">
+        <span>Impala herd, up close</span>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section" id="safaris">
-    <div class="container">
-      <div class="section-head"><div class="eyebrow">What we plan</div><h2>Safaris built around how you want to travel.</h2><p>Choose a classic Kenya experience or let us combine destinations into a journey that fits your dates, interests, group and budget.</p></div>
-      <div class="safari-grid">
-        <article class="safari-card"><img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=85" alt="Wildlife on safari"><div class="safari-body"><span class="tag">Signature experience</span><h3>Maasai Mara Safaris</h3><p>Explore open grasslands, big cats and abundant wildlife on guided game drives. Travel during the Great Migration season for a chance to witness one of nature's most remarkable spectacles.</p><a href="#enquire">Plan a Mara safari →</a></div></article>
-        <article class="safari-card"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85" alt="Mountains and African landscape"><div class="safari-body"><span class="tag">Classic Kenya</span><h3>Amboseli & Kilimanjaro Views</h3><p>See famous elephant herds moving across the plains with Mount Kilimanjaro on the horizon. A beautiful choice for photographers, families and first-time visitors.</p><a href="#enquire">Explore Amboseli →</a></div></article>
-        <article class="safari-card"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85" alt="Mountain scenery"><div class="safari-body"><span class="tag">Made for you</span><h3>Tailor-Made Itineraries</h3><p>Combine parks, private stays and experiences around your preferred pace. We can help shape family holidays, honeymoons, photography trips and multi-park adventures.</p><a href="#enquire">Build your itinerary →</a></div></article>
-        <article class="safari-card"><img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=85" alt="Tropical beach and ocean"><div class="safari-body"><span class="tag">Safari meets coast</span><h3>Safari & Beach Combos</h3><p>Pair days in the wild with time to unwind on Kenya's coast. Add Mombasa, Diani or Watamu for warm ocean water, coastal culture and a slower finish.</p><a href="#enquire">Plan a beach extension →</a></div></article>
-        <article class="safari-card"><img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=85" alt="Group travel"><div class="safari-body"><span class="tag">Travel together</span><h3>Group & Corporate Travel</h3><p>Organised travel for friends, families, teams and corporate groups, with coordinated transport, accommodation and safari logistics.</p><a href="#enquire">Discuss group travel →</a></div></article>
-        <article class="safari-card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Road through a scenic landscape"><div class="safari-body"><span class="tag">Travel made easier</span><h3>Airport & Park Transfers</h3><p>Arrange pickups and transfers between Nairobi, airports, accommodation and major parks. Share your flight and route details and we will help coordinate.</p><a href="#enquire">Arrange a transfer →</a></div></article>
-      </div>
+<!-- SAFARIS -->
+<section class="section" id="safaris">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">What we plan</div>
+      <h2>Safaris built around how you want to travel.</h2>
+      <p>Choose a classic Kenya experience or let us combine destinations into a journey that fits your interests and budget.</p>
     </div>
-  </section>
 
-  <section class="section why" id="why">
-    <div class="container">
-      <div class="section-head"><div class="eyebrow">Why travellers choose us</div><h2>Two decades of doing this the honest way.</h2><p>Good safari planning is about more than getting from one park to another. It is about listening, local knowledge and taking care of the details.</p></div>
-      <div class="why-grid">
-        <div class="why-item"><div class="number">01</div><h3>20+ Years' Experience</h3><p>First-hand knowledge of Kenya's parks, roads, seasons and the practical details that make a trip run smoothly.</p></div>
-        <div class="why-item"><div class="number">02</div><h3>Family-Run Service</h3><p>You speak directly to the people planning your journey — not a call centre or a chain of booking agents.</p></div>
-        <div class="why-item"><div class="number">03</div><h3>Personal Itineraries</h3><p>Your safari is shaped around your dates, interests, travel style, group size and budget. No one-size-fits-all package.</p></div>
-        <div class="why-item"><div class="number">04</div><h3>Still Active, Still Working</h3><p>We remain involved in planning and coordinating journeys, with personal attention from the first conversation.</p></div>
-      </div>
-      <div class="process">
-        <div><b>STEP 01</b><h3>Tell us what you imagine</h3><p>Share your preferred dates, number of travellers, destinations and the kind of experience you want.</p></div>
-        <div><b>STEP 02</b><h3>We shape your journey</h3><p>We discuss suitable routes, timing, accommodation options and an itinerary that works with your budget.</p></div>
-        <div><b>STEP 03</b><h3>Get ready for Kenya</h3><p>Once the details are agreed, we help coordinate the arrangements and keep communication clear before you travel.</p></div>
-      </div>
-    </div>
-  </section>
+    <div class="safari-grid">
 
-  <section class="section enquire" id="enquire">
-    <div class="container enquire-layout">
-      <div class="contact-intro">
-        <div class="eyebrow">Request a booking</div><h2>Let's plan your Kenya safari.</h2>
-        <p>Tell us a little about the trip you have in mind. Whether you know exactly where you want to go or would like some guidance, our team will be happy to help.</p>
-        <p>For a more accurate proposal, include your travel dates, number of adults and children, preferred destinations and approximate budget per person if known.</p>
-        <div class="contact-detail"><small>Director</small><strong>Mohammed Hanif</strong><p>Call / WhatsApp: <a href="tel:+254720934433">0720 934 433</a><br>Email: <a href="mailto:tabzriankay14@gmail.com">tabzriankay14@gmail.com</a></p></div>
-        <div class="contact-detail"><small>Safari Coordinator</small><strong>Tabbasum Khan</strong><p><a href="tel:+254741299358">0741 299 358</a></p></div>
-        <div class="contact-detail"><small>Tour Guide</small><strong>Javed Khan</strong><p><a href="tel:+254708180455">0708 180 455</a></p></div>
-        <div class="contact-detail"><small>Based in</small><strong>Nairobi, Kenya</strong></div>
-      </div>
-      <form id="bookingForm">
-        <div class="form-grid">
-          <div class="field"><label for="name">Full name *</label><input id="name" name="name" autocomplete="name" required placeholder="Your full name"></div>
-          <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
-          <div class="field"><label for="phone">Phone / WhatsApp *</label><input id="phone" name="phone" type="tel" required placeholder="+254..."></div>
-          <div class="field"><label for="travellers">Number of travellers *</label><select id="travellers" name="travellers" required><option value="">Select group size</option><option>1 traveller</option><option>2 travellers</option><option>3–4 travellers</option><option>5–8 travellers</option><option>9+ travellers</option></select></div>
-          <div class="field"><label for="date">Preferred start date</label><input id="date" name="date" type="date"></div>
-          <div class="field"><label for="duration">Trip duration</label><select id="duration" name="duration"><option value="">Select duration</option><option>1–2 days</option><option>3–5 days</option><option>6–8 days</option><option>9–14 days</option><option>More than 2 weeks</option><option>Not sure yet</option></select></div>
-          <div class="field full"><label for="type">Safari type *</label><select id="type" name="type" required><option value="">Choose an experience</option><option>Maasai Mara Safari</option><option value="Tsavo East National Park">Tsavo East National Park</option><option>Amboseli & Kilimanjaro Views</option><option>Tailor-Made Itinerary</option><option>Safari & Beach Combo</option><option>Group / Corporate Travel</option><option>Airport & Park Transfers</option><option>Not sure yet — advise me</option></select></div>
-          <div class="field full"><label for="budget">Estimated budget per person (optional)</label><select id="budget" name="budget"><option value="">Choose a budget range</option><option>Below USD 500</option><option>USD 500–1,000</option><option>USD 1,000–2,000</option><option>USD 2,000–3,500</option><option>USD 3,500+</option><option>I'd like advice</option></select></div>
-          <div class="field full"><label for="message">Tell us more about your trip</label><textarea id="message" name="message" placeholder="Destinations you have in mind, accommodation preferences, children travelling, special occasions or anything else we should know..."></textarea></div>
+      <article class="safari-card">
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=85" alt="Maasai Mara safari" loading="lazy">
+        <div class="safari-body">
+          <span class="tag">Signature experience</span>
+          <h3>Maasai Mara Safaris</h3>
+          <p>Explore open grasslands, big cats and abundant wildlife on guided game drives. Experience the Great Migration season when conditions permit.</p>
+          <a href="#enquire">Plan a Mara safari →</a>
         </div>
-        <button class="btn" type="submit">Send Booking Request</button>
-        <p class="form-note">
-Your enquiry will open in WhatsApp.
-Please review the details and press Send to submit your request.
-</p>
-      </form>
+      </article>
+
+      <article class="safari-card">
+        <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85" alt="Amboseli landscape" loading="lazy">
+        <div class="safari-body">
+          <span class="tag">Classic Kenya</span>
+          <h3>Amboseli & Kilimanjaro</h3>
+          <p>Discover elephant herds moving across the plains with Mount Kilimanjaro on the horizon.</p>
+          <a href="#enquire">Explore Amboseli →</a>
+        </div>
+      </article>
+
+      <article class="safari-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85" alt="Mountain scenery" loading="lazy">
+        <div class="safari-body">
+          <span class="tag">Made for you</span>
+          <h3>Tailor-Made Safaris</h3>
+          <p>Combine destinations, accommodation and experiences around your preferred pace.</p>
+          <a href="#enquire">Build your itinerary →</a>
+        </div>
+      </article>
+
+      <article class="safari-card">
+        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=85" alt="Kenyan coast" loading="lazy">
+        <div class="safari-body">
+          <span class="tag">Safari meets coast</span>
+          <h3>Safari & Beach</h3>
+          <p>Combine wildlife adventures with relaxing days in Diani, Mombasa or Watamu.</p>
+          <a href="#enquire">Plan a beach extension →</a>
+        </div>
+      </article>
+
+      <article class="safari-card">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=85" alt="Group travel" loading="lazy">
+        <div class="safari-body">
+          <span class="tag">Travel together</span>
+          <h3>Group & Corporate Travel</h3>
+          <p>Coordinated travel arrangements for families, friends, teams and corporate groups.</p>
+          <a href="#enquire">Discuss group travel →</a>
+        </div>
+      </article>
+
+      <article class="safari-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Scenic road" loading="lazy">
+        <div class="safari-body">
+          <span class="tag">Travel made easier</span>
+          <h3>Airport & Park Transfers</h3>
+          <p>Arrange transport between airports, Nairobi, accommodation and safari destinations.</p>
+          <a href="#enquire">Arrange a transfer →</a>
+        </div>
+      </article>
+
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- VEHICLES -->
+<section class="section vehicles" id="vehicles">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">The journey matters</div>
+      <h2>Travel through Kenya in comfort.</h2>
+      <p>Your safari experience includes more than the destination. Ask our team about suitable safari transport for your group and itinerary.</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?auto=format&fit=crop&w=900&q=85" alt="Safari vehicle in nature" loading="lazy">
+        <div class="feature-content">
+          <h3>Safari Game Drives</h3>
+          <p>Discuss suitable safari vehicles for wildlife viewing and your planned destinations.</p>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Scenic mountain journey" loading="lazy">
+        <div class="feature-content">
+          <h3>Comfortable Road Travel</h3>
+          <p>Plan road journeys between Nairobi, national parks and other destinations.</p>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=85" alt="Nature and safari landscape" loading="lazy">
+        <div class="feature-content">
+          <h3>Private Travel Arrangements</h3>
+          <p>Ask about transport arrangements suited to your group size and travel requirements.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ACCOMMODATION -->
+<section class="section accommodation" id="accommodation">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Stay your way</div>
+      <h2>Accommodation for every kind of traveller.</h2>
+      <p>From comfortable stays to memorable safari camp experiences, let us help you explore suitable accommodation options.</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=85" alt="Comfortable lodge accommodation" loading="lazy">
+        <div class="feature-content">
+          <h3>Lodges & Hotels</h3>
+          <p>Explore accommodation options close to your preferred destinations.</p>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=900&q=85" alt="Tented camp in nature" loading="lazy">
+        <div class="feature-content">
+          <h3>Tented Camps</h3>
+          <p>Experience a closer connection with nature through safari-style stays.</p>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=900&q=85" alt="Holiday accommodation" loading="lazy">
+        <div class="feature-content">
+          <h3>Private Stays</h3>
+          <p>Discuss accommodation suited to families, couples and groups.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section why" id="why">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Why travellers choose us</div>
+      <h2>Four decades of doing this the personal way.</h2>
+      <p>Good safari planning is about listening, local knowledge and taking care of the details.</p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="number">01</div>
+        <h3>Established in 1980</h3>
+        <p>A long-standing connection with Kenya and its safari destinations.</p>
+      </div>
+
+      <div class="why-item">
+        <div class="number">02</div>
+        <h3>Family-Run Service</h3>
+        <p>Direct communication with the people involved in planning your journey.</p>
+      </div>
+
+      <div class="why-item">
+        <div class="number">03</div>
+        <h3>Personal Itineraries</h3>
+        <p>Journeys shaped around your dates, interests, group size and budget.</p>
+      </div>
+
+      <div class="why-item">
+        <div class="number">04</div>
+        <h3>Local Knowledge</h3>
+        <p>Personal guidance when choosing destinations and travel arrangements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section" id="team">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">The people behind the journey</div>
+      <h2>Meet the Khan Safaris team.</h2>
+      <p>Personal service begins with people. Get in touch directly with our team.</p>
+    </div>
+
+    <div class="team-grid">
+      <article class="team-card">
+        <div class="team-placeholder">MH</div>
+        <div class="team-content">
+          <span class="tag">Director</span>
+          <h3>Mohammed Hanif</h3>
+          <p>Oversees the company and safari arrangements.</p>
+          <a href="tel:+254720934433">+254 720 934 433</a>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-placeholder">TK</div>
+        <div class="team-content">
+          <span class="tag">Safari Coordinator</span>
+          <h3>Tabassum Khan</h3>
+          <p>Contact for safari enquiries and trip coordination.</p>
+          <a href="tel:+254741299358">+254 741 299 358</a>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-placeholder">JK</div>
+        <div class="team-content">
+          <span class="tag">Tour Guide</span>
+          <h3>Javed Khan</h3>
+          <p>Contact our team for guidance on safari arrangements.</p>
+          <a href="tel:+254708180455">+254 708 180 455</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLE ITINERARIES -->
+<section class="section itineraries" id="experiences">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Find your adventure</div>
+      <h2>Ideas for your next Kenya safari.</h2>
+      <p>Explore sample trip durations. Every itinerary can be adjusted to your dates, preferences and budget.</p>
+    </div>
+
+    <div class="itinerary-grid">
+      <article class="itinerary-card">
+        <span class="tag">Wildlife escape</span>
+        <h3>3-Day Maasai Mara</h3>
+        <p>Discover the Mara's remarkable wildlife and open plains.</p>
+        <ul>
+          <li>Maasai Mara National Reserve</li>
+          <li>Wildlife viewing</li>
+          <li>Guided game drives</li>
+        </ul>
+        <a href="#enquire">Enquire about this trip →</a>
+      </article>
+
+      <article class="itinerary-card">
+        <span class="tag">Classic Kenya</span>
+        <h3>5-Day Kenya Adventure</h3>
+        <p>Explore more of Kenya through a multi-destination journey.</p>
+        <ul>
+          <li>Amboseli</li>
+          <li>Wildlife experiences</li>
+          <li>Scenic road journeys</li>
+        </ul>
+        <a href="#enquire">Enquire about this trip →</a>
+      </article>
+
+      <article class="itinerary-card">
+        <span class="tag">Extended escape</span>
+        <h3>7-Day Safari & Beach</h3>
+        <p>Combine wildlife adventures with time on the Kenyan coast.</p>
+        <ul>
+          <li>Safari destination of choice</li>
+          <li>Coastal extension</li>
+          <li>Relaxation and exploration</li>
+        </ul>
+        <a href="#enquire">Enquire about this trip →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GUEST REVIEWS -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Guest experiences</div>
+      <h2>Every journey tells a story.</h2>
+      <p>We look forward to sharing the experiences and feedback of travellers who have journeyed with Khan Safaris.</p>
+    </div>
+
+    <div class="review-placeholder">
+      <div class="review-stars">★★★★★</div>
+      <h3>Your safari story could be featured here.</h3>
+      <p>We welcome feedback from our guests. Contact us to share your experience.</p>
+      <a class="btn" href="https://wa.me/254741299358?text=Hello%20Khan%20Safaris%2C%20I%20would%20like%20to%20share%20my%20safari%20experience." target="_blank" rel="noopener">Share Your Experience</a>
+    </div>
+  </div>
+</section>
+
+<!-- TRAVEL INFORMATION -->
+<section class="section travel-info" id="travel-info">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Before you travel</div>
+      <h2>Planning your visit to Kenya.</h2>
+      <p>A little preparation makes your journey easier. Here are some things to consider before travelling.</p>
+    </div>
+
+    <div class="info-grid">
+      <article class="info-card">
+        <h3>Best time to visit</h3>
+        <p>Kenya offers wildlife experiences throughout the year. The best dates depend on your preferred parks, wildlife interests and seasonal conditions.</p>
+      </article>
+
+      <article class="info-card">
+        <h3>Entry requirements</h3>
+        <p>Check the latest Kenyan entry requirements and Electronic Travel Authorisation (eTA) guidance before departure.</p>
+        <a href="https://etakenya.go.ke/" target="_blank" rel="noopener">Official Kenya eTA website →</a>
+      </article>
+
+      <article class="info-card">
+        <h3>Airport arrivals</h3>
+        <p>Share your arrival airport, flight details and accommodation location with our team to discuss transfer arrangements.</p>
+      </article>
+
+      <article class="info-card">
+        <h3>What to pack</h3>
+        <p>Consider comfortable clothing, walking shoes, sun protection, insect repellent, a hat and a camera.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING PROCESS -->
+<section class="section process-section">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">How it works</div>
+      <h2>Your journey starts with a conversation.</h2>
+    </div>
+
+    <div class="process">
+      <div><b>STEP 01</b><h3>Tell us what you imagine</h3><p>Share your preferred dates, travellers, destinations and budget.</p></div>
+      <div><b>STEP 02</b><h3>We shape your journey</h3><p>We discuss suitable routes, accommodation and travel arrangements.</p></div>
+      <div><b>STEP 03</b><h3>Confirm your arrangements</h3><p>Review your proposal and agreed booking terms before confirming your trip.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq-section" id="faq">
+  <div class="container faq-layout">
+    <div class="section-head">
+      <div class="eyebrow">Frequently asked questions</div>
+      <h2>Good to know before you go.</h2>
+      <p>Some useful information to help you plan your safari.</p>
+    </div>
+
+    <div class="faq-list">
+
+      <details>
+        <summary>How do I book a safari?</summary>
+        <p>Complete our enquiry form or contact us on WhatsApp. We will discuss your requirements and prepare a suitable proposal.</p>
+      </details>
+
+      <details>
+        <summary>Can I customise my safari?</summary>
+        <p>Yes. Tell us your preferred destinations, dates, group size, accommodation preferences and budget so we can discuss an itinerary.</p>
+      </details>
+
+      <details>
+        <summary>Do you organise private safaris?</summary>
+        <p>Contact our team to discuss private safari arrangements and available options for your group.</p>
+      </details>
+
+      <details>
+        <summary>Can you arrange accommodation?</summary>
+        <p>We can discuss accommodation options as part of your safari planning, subject to availability and agreed arrangements.</p>
+      </details>
+
+      <details>
+        <summary>Do you offer airport transfers?</summary>
+        <p>Yes, airport and park transfers can be discussed as part of your travel arrangements.</p>
+      </details>
+
+      <details>
+        <summary>What is included in the safari price?</summary>
+        <p>Inclusions depend on the itinerary and proposal. Ask for a written breakdown of transport, accommodation, meals, park fees and other services before confirming.</p>
+      </details>
+
+      <details>
+        <summary>What payment methods do you accept?</summary>
+        <p>Payment methods, deposit requirements and payment deadlines will be communicated directly by our team in your booking proposal.</p>
+      </details>
+
+      <details>
+        <summary>When is my booking confirmed?</summary>
+        <p>An enquiry is not a confirmed booking. Your booking is confirmed only after the agreed arrangements and payment conditions have been completed and confirmed by our team.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING ENQUIRY -->
+<section class="section enquire" id="enquire">
+  <div class="container enquire-layout">
+
+    <div class="contact-intro">
+      <div class="eyebrow">Request a booking</div>
+      <h2>Let's plan your Kenya safari.</h2>
+
+      <p>
+        Tell us a little about the trip you have in mind.
+        Whether you know exactly where you want to go or
+        would like some guidance, our team will be happy to help.
+      </p>
+
+      <p>
+        Include your travel dates, number of adults and children,
+        preferred destinations and approximate budget.
+      </p>
+
+      <div class="contact-detail">
+        <small>Director</small>
+        <strong>Mohammed Hanif</strong>
+        <p>
+          Call / WhatsApp:
+          <a href="tel:+254720934433">+254 720 934 433</a><br>
+          Email:
+          <a href="mailto:tabzriankay14@gmail.com">tabzriankay14@gmail.com</a>
+        </p>
+      </div>
+
+      <div class="contact-detail">
+        <small>Safari Coordinator</small>
+        <strong>Tabassum Khan</strong>
+        <p><a href="tel:+254741299358">+254 741 299 358</a></p>
+      </div>
+
+      <div class="contact-detail">
+        <small>Tour Guide</small>
+        <strong>Javed Khan</strong>
+        <p><a href="tel:+254708180455">+254 708 180 455</a></p>
+      </div>
+
+      <div class="contact-detail">
+        <small>Based in</small>
+        <strong>Nairobi, Kenya</strong>
+      </div>
+    </div>
+
+    <form id="bookingForm">
+
+      <div class="form-grid">
+
+        <div class="field">
+          <label for="name">Full name *</label>
+          <input id="name" name="name" autocomplete="name" required placeholder="Your full name">
+        </div>
+
+        <div class="field">
+          <label for="email">Email address *</label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        </div>
+
+        <div class="field full">
+          <label for="phone">Phone / WhatsApp number *</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Enter your phone number">
+          <small class="input-hint">Select your country and enter your number. International codes are supported.</small>
+        </div>
+
+        <div class="field">
+          <label for="travellers">Number of travellers *</label>
+          <select id="travellers" name="travellers" required>
+            <option value="">Select group size</option>
+            <option>1 traveller</option>
+            <option>2 travellers</option>
+            <option>3–4 travellers</option>
+            <option>5–8 travellers</option>
+            <option>9+ travellers</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="date">Preferred start date</label>
+          <input id="date" name="date" type="date">
+        </div>
+
+        <div class="field">
+          <label for="duration">Trip duration</label>
+          <select id="duration" name="duration">
+            <option value="">Select duration</option>
+            <option>1–2 days</option>
+            <option>3–5 days</option>
+            <option>6–8 days</option>
+            <option>9–14 days</option>
+            <option>More than 2 weeks</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="type">Safari type *</label>
+          <select id="type" name="type" required>
+            <option value="">Choose an experience</option>
+            <option>Maasai Mara Safari</option>
+            <option>Tsavo East National Park</option>
+            <option>Amboseli & Kilimanjaro Views</option>
+            <option>Tailor-Made Itinerary</option>
+            <option>Safari & Beach Combo</option>
+            <option>Group / Corporate Travel</option>
+            <option>Airport & Park Transfers</option>
+            <option>Not sure yet — advise me</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="budget">Estimated budget per person</label>
+          <select id="budget" name="budget">
+            <option value="">Choose a budget range</option>
+            <option>Below USD 500</option>
+            <option>USD 500–1,000</option>
+            <option>USD 1,000–2,000</option>
+            <option>USD 2,000–3,500</option>
+            <option>USD 3,500+</option>
+            <option>I'd like advice</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="message">Tell us more about your trip</label>
+          <textarea id="message" name="message" placeholder="Destinations, accommodation preferences, children travelling, special occasions or anything else we should know..."></textarea>
+        </div>
+
+      </div>
+
+      <button class="btn" type="submit">Send Booking Request via WhatsApp</button>
+
+      <p class="form-note">
+        Your enquiry will open in WhatsApp. Review the details and press Send to submit your request. Your enquiry is not a confirmed booking.
+      </p>
+
+      <p id="formError" class="form-error" role="alert" aria-live="polite"></p>
+
+    </form>
+  </div>
+</section>
+
 </main>
 
-<footer><div class="container footer-inner"><div><div class="footer-brand">Khan Safaris</div><p>Kenya · Family-run · Est. 1980</p></div><p>© <span id="year"></span> Khan Safaris, Kenya. All rights reserved.</p><p>Nairobi, Kenya</p></div></footer>
-<a class="whatsapp" href="https://wa.me/254741299358?text=Hello%20Khan%20Safaris%2C%20I%27d%20like%20to%20enquire%20about%20a%20safari." target="_blank" rel="noopener">WhatsApp Us</a>
-  <script src="script.js" defer></script>
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-inner">
+
+    <div>
+      <div class="footer-brand">Khan Safaris</div>
+      <p>Kenya · Family-run · Est. 1980</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#safaris">Safaris</a>
+      <a href="#faq">FAQs</a>
+      <a href="#enquire">Contact</a>
+    </div>
+
+    <p>© <span id="year"></span> Khan Safaris, Kenya. All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/254741299358?text=Hello%20Khan%20Safaris%2C%20I%27d%20like%20to%20enquire%20about%20a%20safari." target="_blank" rel="noopener">
+  WhatsApp Us
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.3.1/build/js/intlTelInput.min.js"></script>
+<script src="script.js" defer></script>
+
 </body>
 </html>
